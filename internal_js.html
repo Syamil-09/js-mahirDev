@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman dengan JS Internal</title>
+    <script>
+        // Kode JavaScript di tulis langsung di sini
+        console.log("Assallamualaikum, Hello Good People")
+
+        function sapaOrang(nama) {
+            document.getElementById("salam").innerHTML = "Assallamualaikum, " + nama + " Welcome to my website"
+        }
+    </script>
+</head>
+<body>
+    <h1>Belajar Javascript Internal</h1>
+    <p id="salam">Tunggu salam . . . </p>
+    <button onclick="sapaOrang('Syamil')">Sapa Saya!</button>
+    
+    <script>
+        console.log("Halo dari JavaScript internal di akhir body!");
+        // Kamu juga bisa taruh skrip internal di sini
+    </script>
+</body>
+</html>
